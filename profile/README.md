@@ -36,14 +36,14 @@
 
 | Project | Sector | Stack & Verified Scope | Case Study |
 | :--- | :--- | :--- | :--- |
-| **Bakar Nile Cruise** | Tourism & Hospitality | Bilingual cruise booking & itinerary platform (Luxor–Aswan) | [Case Study](https://dogethertech.com/work/bakar-nile-cruise) |
-| **Elzawy Online Store** | Retail E-Commerce | Custom storefront, catalog architecture & checkout flow | [Case Study](https://dogethertech.com/work/elzawy-online-store) |
+| **Bakar Nile Cruise** | Tourism & Hospitality | Bilingual cruise booking & itinerary platform (Luxor–Aswan) | [Case Study](https://dogethertech.com/work/bakar-nile-cruise-platform) |
+| **Elzawy New** | Restaurants & Online Ordering | Arabic RTL digital menu, branch ordering & direct checkout | [Case Study](https://dogethertech.com/work/elzawy-online-store) |
 | **Dawir** | FinTech / Installments | Installment portfolio, contract scheduling & collection workflows | [Case Study](https://dogethertech.com/work/dawir-installment-management) |
-| **Diyar App** | Construction Marketplace | Published Android & iOS mobile ecosystem for engineers & suppliers | [Case Study](https://dogethertech.com/work/diyar-construction-marketplace) |
-| **Dar Scan** | Healthcare / Radiology | Medical center web presence, branch routing & patient booking flow | [Case Study](https://dogethertech.com/work) |
-| **Chicken One** | Restaurants & QSR | Digital menu, branch ordering & kitchen workflow | [Case Study](https://dogethertech.com/work) |
-| **Aruqah** | Specialty E-Commerce | Arabic RTL product discovery & direct checkout | [Case Study](https://dogethertech.com/work) |
-| **Sharm Kite Surf** | Adventure Tourism | Multilingual activity booking & scheduling platform | [Case Study](https://dogethertech.com/work/sharm-kite-surf-booking) |
+| **DIYAR App** | Construction Marketplace | Published Android & iOS mobile ecosystem for engineers & suppliers | [Case Study](https://dogethertech.com/work/diyar-construction-marketplace-app) |
+| **DAR Scan** | Healthcare / Radiology | Radiology center management demo, branch routing & patient booking | [Case Study](https://dogethertech.com/work/dar-scan-radiology-management-demo) |
+| **Chicken One** | QSR & Food Brands | Corporate restaurant web presence, menu showcase & ordering flow | [Case Study](https://dogethertech.com/work/chicken-one-company-website) |
+| **Aruqah** | Real Estate & Contracting | Contracting, finishing & real estate project portfolio platform | [Case Study](https://dogethertech.com/work/aruqah-real-estate-platform) |
+| **Sharm Kite Surf** | Adventure Tourism | Multilingual watersports & kite-surfing booking platform | [Case Study](https://dogethertech.com/work/sharm-kite-surf-booking) |
 
 ---
 
