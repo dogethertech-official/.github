@@ -29,3 +29,29 @@
 | **Interactive Engineering Tools** | Scope Calculator, 36-Month Custom vs. SaaS TCO, POS Hardware Checker & Audit | [dogethertech.com/tools](https://dogethertech.com/tools) |
 | **Platform Comparisons** | [Custom vs SaaS](https://dogethertech.com/compare/custom-vs-saas) · [Store vs Salla/Zid](https://dogethertech.com/compare/custom-store-vs-salla-zid) · [POS vs Foodics](https://dogethertech.com/compare/custom-pos-vs-foodics) · [ERP vs Odoo](https://dogethertech.com/compare/custom-erp-vs-odoo) | [dogethertech.com/compare](https://dogethertech.com/compare) |
 | **Technical Architecture Studies** | Offline-First Retail Sync, Low-Latency Logistics, Payment Webhook Idempotency | [dogethertech.com/technical-studies](https://dogethertech.com/technical-studies) |
+
+---
+
+## Selected Delivered Systems & Case Studies (`/work`)
+
+| Project | Sector | Stack & Verified Scope | Case Study |
+| :--- | :--- | :--- | :--- |
+| **Bakar Nile Cruise** | Tourism & Hospitality | Bilingual cruise booking & itinerary platform (Luxor–Aswan) | [Case Study](https://dogethertech.com/work/bakar-nile-cruise-platform) |
+| **Elzawy New** | Restaurants & Online Ordering | Arabic RTL digital menu, branch ordering & direct checkout | [Case Study](https://dogethertech.com/work/elzawy-online-store) |
+| **Dawir** | FinTech / Installments | Installment portfolio, contract scheduling & collection workflows | [Case Study](https://dogethertech.com/work/dawir-installment-management) |
+| **DIYAR App** | Construction Marketplace | Published Android & iOS mobile ecosystem for engineers & suppliers | [Case Study](https://dogethertech.com/work/diyar-construction-marketplace-app) |
+| **DAR Scan** | Healthcare / Radiology | Radiology center management demo, branch routing & patient booking | [Case Study](https://dogethertech.com/work/dar-scan-radiology-management-demo) |
+| **Chicken One** | QSR & Food Brands | Corporate restaurant web presence, menu showcase & ordering flow | [Case Study](https://dogethertech.com/work/chicken-one-company-website) |
+| **Aruqah** | Real Estate & Contracting | Contracting, finishing & real estate project portfolio platform | [Case Study](https://dogethertech.com/work/aruqah-real-estate-platform) |
+| **Sharm Kite Surf** | Adventure Tourism | Multilingual watersports & kite-surfing booking platform | [Case Study](https://dogethertech.com/work/sharm-kite-surf-booking) |
+
+---
+
+## Physical Offices & Contact (Egypt)
+
+- **Fayoum Engineering HQ:** Al-Mesallah Square, Fayoum City, Postal Code `63511` — [Google Maps (`CID: 14895545088197808630`)](https://maps.google.com/?cid=14895545088197808630)
+- **Cairo Reception Office:** 15 Ahmed Esmat St., Ain Shams, East Cairo, Postal Code `11757`
+- **Giza Reception Office:** Main Faisal St., Giza Governorate, Postal Code `12512`
+- **Phone / WhatsApp:** `+201062485133` (Sun–Thu, 09:00–17:00 Africa/Cairo, by prior appointment)
+- **Client & Partnership Inquiries:** `contact@dogethertech.com` · `partners@dogethertech.com`
+- **Official Website:** [https://dogethertech.com](https://dogethertech.com)
