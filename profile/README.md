@@ -71,4 +71,4 @@ Zero-dependency, MIT-licensed engineering utilities built from our production re
   - **Fayoum Engineering HQ:** Al-Mesallah Square, Fayoum City, `63511` — [Google Business Profile (`CID: 14895545088197808630`)](https://maps.google.com/?cid=14895545088197808630)
   - **Cairo Reception Office:** 15 Ahmed Esmat St., Ain Shams, East Cairo, `11757`
   - **Giza Reception Office:** Main Faisal St., Giza Governorate, `12512`
-- **Contact:** `+201062485133` · `contact@dogethertech.com` · `partners@dogethertech.com` · [dogethertech.com](https://dogethertech.com)
+- **Contact:** `+201062485133` · `dogethertech@gmail.com` · `partners@dogethertech.com` · [dogethertech.com](https://dogethertech.com)
