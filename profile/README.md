@@ -17,9 +17,10 @@ Zero-dependency, MIT-licensed engineering utilities built from our production re
 
 | Repository | Purpose & Compliance Scope | Companion Live Web Tool |
 | :--- | :--- | :--- |
-| **[egypt-eta-ereceipt-hasher](https://github.com/dogethertech-official/egypt-eta-ereceipt-hasher)** | Canonical JSON serializer, deterministic SHA-256 UUID generator & header validator for **Egypt ETA e-Receipt (Law 206/2020)** | [ETA Compliance Checker](https://dogethertech.com/tools/eta-compliance-checker) |
-- **[`egypt-gcc-software-sow-checklists`](https://github.com/dogethertech-official/egypt-gcc-software-sow-checklists)** — 31 MIT-licensed Arabic & English software SOW, UAT, Egypt ETA Law 206, Saudi ZATCA Phase 2, Offline POS, ERP & n8n acceptance CSV checklists.
-| **[zatca-phase2-tlv-validator](https://github.com/dogethertech-official/zatca-phase2-tlv-validator)** | **Saudi ZATCA Phase 1 & Phase 2 (FATOORA)** TLV QR encoder, decoder & Tags 1–9 schema validator for ERP & POS | [ZATCA Compliance Checker (EN)](https://dogethertech.com/en/tools/zatca-compliance-checker) |
+| **[egypt-gcc-web-aeo-benchmark-2026](https://github.com/dogethertech-official/egypt-gcc-web-aeo-benchmark-2026)** | **2026 Open-Data Benchmark Study:** Anonymized TTFB, JSON-LD, SSR, RTL, WhatsApp CTA & `/llms.txt` AI/AEO readiness across **50 Egypt & GCC commercial sites** | [Website & AEO Audit Checker](https://dogethertech.com/tools/website-audit) |
+| **[zatca-phase2-tlv-validator](https://github.com/dogethertech-official/zatca-phase2-tlv-validator)** | **Saudi ZATCA Phase 1 & Phase 2 (FATOORA)** TLV QR encoder, decoder & Tags 1–9 schema validator for ERP & POS (`@dogethertech/zatca-phase2-tlv-validator`) | [ZATCA Compliance Checker (EN)](https://dogethertech.com/en/tools/zatca-compliance-checker) |
+| **[egypt-eta-ereceipt-hasher](https://github.com/dogethertech-official/egypt-eta-ereceipt-hasher)** | Canonical JSON serializer, deterministic SHA-256 UUID generator & header validator for **Egypt ETA e-Receipt (Law 206/2020)** (`@dogethertech/egypt-eta-ereceipt-hasher`) | [ETA Compliance Checker](https://dogethertech.com/tools/eta-compliance-checker) |
+| **[egypt-gcc-software-sow-checklists](https://github.com/dogethertech-official/egypt-gcc-software-sow-checklists)** | 31 MIT-licensed Arabic & English software SOW, UAT, Egypt ETA Law 206, Saudi ZATCA Phase 2, Offline POS, ERP & n8n acceptance CSV checklists | [Scope Calculator](https://dogethertech.com/tools/scope-calculator) |
 | **[web-bluetooth-escpos-arabic](https://github.com/dogethertech-official/web-bluetooth-escpos-arabic)** | Web Bluetooth ESC/POS thermal receipt printer driver with 1-bit Arabic RTL canvas rasterization & ETA helper | [POS Hardware Compatibility](https://dogethertech.com/tools/pos-hardware-compatibility) |
 
 ---
@@ -66,10 +67,10 @@ Zero-dependency, MIT-licensed engineering utilities built from our production re
 
 ## Verified External Profiles & Engineering Publications
 
-- **B2B Directories & Reviews:** [Clutch](https://clutch.co/profile/dogether-tech) · [GoodFirms](https://www.goodfirms.co/company/dogether-tech) · [Sortlist](https://www.sortlist.com/agency/dogether-tech) · [TechBehemoths](https://techbehemoths.com/company/dogether-tech) · [About.me](https://about.me/dogethertech)
-- **Engineering Publications:** [DoGether Tech on Hashnode](https://dogethertech.hashnode.dev) · [Technical Studies](https://dogethertech.com/technical-studies)
+- **B2B Directories & Reviews:** [G2](https://www.g2.com/products/dogether-tech/reviews) · [Clutch](https://clutch.co/profile/dogether-tech) · [GoodFirms](https://www.goodfirms.co/company/dogether-tech) · [TechReviewer](https://techreviewer.co/companies/dogether-tech) · [TechBehemoths](https://techbehemoths.com/company/dogether-tech) · [Sortlist](https://www.sortlist.com/agency/dogether-tech) · [ProvenExpert](https://www.provenexpert.com/dogether-tech/) · [Enterprise League](https://enterpriseleague.com/company/dogether-tech) · [About.me](https://about.me/dogethertech)
+- **Tools & Engineering Publications:** [Product Hunt](https://www.producthunt.com/products/dogether-zatca-eta-checker) · [YouTube (`@DoGetherTech`)](https://www.youtube.com/@DoGetherTech) · [Medium](https://medium.com/@raafat.ashraf.17) · [Hashnode](https://dogethertech.hashnode.dev) · [Technical Studies](https://dogethertech.com/technical-studies)
 - **Physical Offices in Egypt (by prior appointment, Sun–Thu 09:00–17:00 EET):**
   - **Fayoum Engineering HQ:** Al-Mesallah Square, Fayoum City, `63511` — [Google Business Profile (`CID: 14895545088197808630`)](https://maps.google.com/?cid=14895545088197808630)
   - **Cairo Reception Office:** 15 Ahmed Esmat St., Ain Shams, East Cairo, `11757`
   - **Giza Reception Office:** Main Faisal St., Giza Governorate, `12512`
-- **Contact:** `+201062485133` · `dogethertech@gmail.com` · `partners@dogethertech.com` · [dogethertech.com](https://dogethertech.com)
+- **Contact:** `+201062485133` · `info@dogethertech.com` · `dogethertech@gmail.com` · [dogethertech.com](https://dogethertech.com)
