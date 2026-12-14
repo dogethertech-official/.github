@@ -18,6 +18,7 @@ Zero-dependency, MIT-licensed engineering utilities built from our production re
 | Repository | Purpose & Compliance Scope | Companion Live Web Tool |
 | :--- | :--- | :--- |
 | **[egypt-eta-ereceipt-hasher](https://github.com/dogethertech-official/egypt-eta-ereceipt-hasher)** | Canonical JSON serializer, deterministic SHA-256 UUID generator & header validator for **Egypt ETA e-Receipt (Law 206/2020)** | [ETA Compliance Checker](https://dogethertech.com/tools/eta-compliance-checker) |
+- **[`egypt-gcc-software-sow-checklists`](https://github.com/dogethertech-official/egypt-gcc-software-sow-checklists)** — 31 MIT-licensed Arabic & English software SOW, UAT, Egypt ETA Law 206, Saudi ZATCA Phase 2, Offline POS, ERP & n8n acceptance CSV checklists.
 | **[zatca-phase2-tlv-validator](https://github.com/dogethertech-official/zatca-phase2-tlv-validator)** | **Saudi ZATCA Phase 1 & Phase 2 (FATOORA)** TLV QR encoder, decoder & Tags 1–9 schema validator for ERP & POS | [ZATCA Compliance Checker (EN)](https://dogethertech.com/en/tools/zatca-compliance-checker) |
 | **[web-bluetooth-escpos-arabic](https://github.com/dogethertech-official/web-bluetooth-escpos-arabic)** | Web Bluetooth ESC/POS thermal receipt printer driver with 1-bit Arabic RTL canvas rasterization & ETA helper | [POS Hardware Compatibility](https://dogethertech.com/tools/pos-hardware-compatibility) |
 
