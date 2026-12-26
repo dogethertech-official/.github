@@ -78,4 +78,10 @@ Zero-dependency, MIT-licensed engineering utilities built from our production re
   - **Fayoum Engineering HQ:** Al-Mesallah Square, Fayoum City, `63511` — [Google Business Profile (`CID: 14895545088197808630`)](https://maps.google.com/?cid=14895545088197808630)
   - **Cairo Reception Office:** 15 Ahmed Esmat St., Ain Shams, East Cairo, `11757`
   - **Giza Reception Office:** Main Faisal St., Giza Governorate, `12512`
-- **Contact:** `+201062485133` · `info@dogethertech.com` · `dogethertech@gmail.com` · [dogethertech.com](https://dogethertech.com)
+- **Contact:** `+201062485133` · `info@dogethertech.com` · [dogethertech.com](https://dogethertech.com)
+
+## Latest Engineering Deep-Dives
+
+- [Engineering Cross-Border E-Invoicing in Node.js: Saudi ZATCA Phase 2 (9-Tag TLV + PIH) vs. Egypt ETA e-Receipt (previousUUID)](https://dogethertech.hashnode.dev/engineering-cross-border-e-invoicing-in-node-js-saudi-zatca-phase-2-9-tag-tlv-pih-vs-egypt-eta-e-receipt-previousuuid)
+- [Building an Offline-First Arabic ESC/POS Thermal Receipt Printer with Web Bluetooth and SQLite WAL](https://dogethertech.hashnode.dev/building-an-offline-first-arabic-esc-pos-thermal-receipt-printer-with-web-bluetooth-and-sqlite-wal)
+- [Arabic SOW & UAT Engineering Checklist for Egypt & GCC Software Projects (Medium)](https://medium.com/@raafat.ashraf.17/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%81%D8%AD%D8%B5-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A-sow-uat-checklist-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-91d9e56cb756)
