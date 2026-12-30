@@ -85,3 +85,10 @@ Zero-dependency, MIT-licensed engineering utilities built from our production re
 - [Engineering Cross-Border E-Invoicing in Node.js: Saudi ZATCA Phase 2 (9-Tag TLV + PIH) vs. Egypt ETA e-Receipt (previousUUID)](https://dogethertech.hashnode.dev/engineering-cross-border-e-invoicing-in-node-js-saudi-zatca-phase-2-9-tag-tlv-pih-vs-egypt-eta-e-receipt-previousuuid)
 - [Building an Offline-First Arabic ESC/POS Thermal Receipt Printer with Web Bluetooth and SQLite WAL](https://dogethertech.hashnode.dev/building-an-offline-first-arabic-esc-pos-thermal-receipt-printer-with-web-bluetooth-and-sqlite-wal)
 - [Arabic SOW & UAT Engineering Checklist for Egypt & GCC Software Projects (Medium)](https://medium.com/@raafat.ashraf.17/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%81%D8%AD%D8%B5-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A-sow-uat-checklist-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-91d9e56cb756)
+## Technical Research & Engineering Guides
+
+
+
+- [2027 MENA E-Invoicing Readiness Study (ETA · ZATCA Wave 25 · UAE MD 197/CD 173)](https://dogethertech.com/en/studies/mena-einvoicing-eta-zatca-peppol-readiness-2027)
+- [UAE Peppol PINT-AE (Jan 2027) TypeScript UBL 2.1 Validator Guide (Hashnode)](https://dogethertech.hashnode.dev/uae-e-invoicing-peppol-pint-ae-jan-2027-building-a-typescript-ubl-2-1-xml-scheme-0235-validator)
+- [Saudi ZATCA Phase 2 Wave 25 — 5 Production Errors Fix Guide (Medium)](https://medium.com/@raafat.ashraf.17/saudi-zatca-phase-2-wave-25-feb-1-2027-fixing-the-5-production-errors-that-break-custom-erps-2bb609f940b2)
